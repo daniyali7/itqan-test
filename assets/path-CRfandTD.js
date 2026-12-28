@@ -1,0 +1,1 @@
+import{r}from"./Week-l1DshszJ.js";var t={beginner:`l1`,intermediate:`m1`,advanced:`m1`};function n(n,e){let i=r.findIndex(r=>r.id===(e??t[n.level]));return[...r.slice(i),...r.slice(0,i)].find(r=>!n.lessons[r.id])??null}export{n as t};

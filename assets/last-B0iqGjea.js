@@ -1,0 +1,1 @@
+var e=`itqan-report`,t=t=>sessionStorage.setItem(e,JSON.stringify(t)),n=()=>{try{return JSON.parse(sessionStorage.getItem(e)??`null`)}catch{return null}};export{t as n,n as t};

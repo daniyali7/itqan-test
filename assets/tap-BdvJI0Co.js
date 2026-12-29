@@ -1,0 +1,1 @@
+import{h as e}from"./store-Ro9zIpf3.js";var t=typeof navigator<`u`&&`vibrate`in navigator;function n(){if(t&&e.getState().tap)try{navigator.vibrate(7)}catch{}}export{n,t};
